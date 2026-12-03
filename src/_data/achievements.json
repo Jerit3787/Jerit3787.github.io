@@ -5,6 +5,7 @@
             "heading": "CTF & Cybersecurity Competitions",
             "intro": "Achievements in Capture The Flag competitions and cybersecurity challenges",
             "items": [{
+                    "featured": true,
                     "image": "/assets/img/experience15.jfif",
                     "alt": "Me, Muhaimin and Afiq Danial holding our mock cheque for the prize and certification under EC-Council. Credit to BERNAMA for the image.",
                     "title": "NexSec 2026",
@@ -30,6 +31,7 @@
                         "Capture The Flag"
                     ]
                 }, {
+                    "featured": true,
                     "image": "/assets/img/experience12.jfif",
                     "alt": "Afiq Danial, me and Muhaimin holding the mock cheque for our 1st place",
                     "title": "UiTM iHack CTF 2026",
@@ -62,6 +64,7 @@
                         "Capture The Flag"
                     ]
                 }, {
+                    "featured": true,
                     "image": "/assets/img/experience13.jfif",
                     "alt": "Syihab Dhiaulhaq Mohd Khairil Shahrizal, Adlie Hadif Bin Zul Hasnan, Lee Wei Xuan and me holding our Malaysia flag, certs and a plaque. Credit to AJCCBC for the image",
                     "title": "Cyber SEA Game 2026",
@@ -100,7 +103,6 @@
                         "Capture The Flag"
                     ]
                 }, {
-                    "featured": true,
                     "image": "/assets/img/experience9.jfif",
                     "alt": "Afiq Danial, Me and Muhaimin holding our 3rd place cheque at NexSec 2025",
                     "title": "NexSec 2025",
@@ -143,7 +145,6 @@
                     ]
                 },
                 {
-                    "featured": true,
                     "image": "/assets/img/experience10.jfif",
                     "alt": "Muhaimin and Afiq Danial holding our hampers and me holding our certificates at IGOH 2025",
                     "title": "iGOH 2025",
@@ -164,7 +165,6 @@
                     ]
                 },
                 {
-                    "featured": true,
                     "image": "/assets/img/experience6.jfif",
                     "alt": "Muhaimin, Me and Afiq Danial holding our 5th place cheque at IBOH CTF 2025 - Stage 1.",
                     "title": "IBOH CTF 2025 - Stage 1",

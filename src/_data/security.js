@@ -19,7 +19,9 @@ module.exports = async function () {
   return {
     intro: "Competitions, writeups, talks, and challenges from my CTF journey",
     archiveUrl: "/achievements/",
-    competitions: byKind(sections, "competition").slice(0, PER_ROW),
+    competitions: byKind(sections, "competition")
+      .filter((item) => item.featured)
+      .slice(0, PER_ROW),
     talks: await enrich(byKind(sections, "talk").slice(0, PER_ROW)),
     challenges: await enrich(byKind(sections, "challenge").slice(0, PER_ROW)),
   };
