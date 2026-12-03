@@ -31,7 +31,7 @@
                     ]
                 }, {
                     "image": "/assets/img/experience12.jfif",
-                    "alt": "",
+                    "alt": "Afiq Danial, me and Muhaimin holding the mock cheque for our 1st place",
                     "title": "UiTM iHack CTF 2026",
                     "kind": "competition",
                     "rank": {
@@ -48,7 +48,7 @@
                 },
                 {
                     "image": "/assets/img/experience14.jfif",
-                    "alt": "Afiq Danial and me holding the mock cheque for our 6th place",
+                    "alt": "Afiq Danial and me holding the mock cheque for our 6th place. Credit to IBOH 2026 media team for the image.",
                     "title": "IBOH CTF 2026",
                     "kind": "competition",
                     "rank": {
@@ -166,7 +166,7 @@
                 {
                     "featured": true,
                     "image": "/assets/img/experience6.jfif",
-                    "alt": "Muhaimin, Me and Afiq Danial holding our 5th place cheque at IBOH CTF 2025 - Stage 1",
+                    "alt": "Muhaimin, Me and Afiq Danial holding our 5th place cheque at IBOH CTF 2025 - Stage 1. Credit to IBOH 2025 media team for the image.",
                     "title": "IBOH CTF 2025 - Stage 1",
                     "kind": "competition",
                     "rank": {
@@ -174,7 +174,7 @@
                         "ord": "th"
                     },
                     "date": "November 2025",
-                    "description": "Earned 5th in IBOH CTF 2025 - Stage 1 hosted by APU FSeC-SS, successfully solving challenges in Web Exploitation. Credit to IBOH 2025 media team for the image.",
+                    "description": "Earned 5th in IBOH CTF 2025 - Stage 1 hosted by APU FSeC-SS, successfully solving challenges in Web Exploitation.",
                     "links": [{
                         "label": "View LinkedIn Post",
                         "href": "https://www.linkedin.com/posts/jerit3787_dear-connections-last-saturdays-capture-activity-7393521175076749312-s2Ou"
@@ -249,7 +249,7 @@
                 },
                 {
                     "image": "/assets/img/experience3.jfif",
-                    "alt": "Muhd Hafiz, Me and Shree giving talk at UPM",
+                    "alt": "Muhd Hafiz, Me and Shree giving talk at UPM. Credit to UPM GDoC media team for the image.",
                     "title": "Introduction to CTF — UPM GDoC",
                     "kind": "talk",
                     "date": "May 2025",
